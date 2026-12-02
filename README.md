@@ -5092,6 +5092,42 @@ El Sprint Backlog 4 presenta las historias de usuario seleccionadas para el spri
 </tbody>
 </table>
 
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+Durante el Sprint 4 se registraron múltiples commits en los tres repositorios del producto durante el día 01/12/2026. En la Landing Page se actualizaron los botones para redirigir a los usuarios al inicio de sesión de la plataforma Rumbo. Tanto en el Frontend Web Application como en los Web Services se agregó el Bounded Context de Identity and Access Management, que permite gestionar las cuentas de usuario y controlar sus accesos. Por último, se realizaron correcciones menores en el Bounded Context de Subscription and Billing. Las tablas a continuación reflejan los commits registrados, siguiendo las convenciones de Conventional Commits y GitFlow.
+
+## Repositorio Landing Page
+
+| Repository             | Branch | Commit Id | Commit Message                                                   | Commit Message Body | Committed on (Date) |
+| ---------------------- | ------ | --------- | ---------------------------------------------------------------- | ------------------- | ------------------- |
+| AIpaca-OS/landing-page | main   | c5c9be4   | fix(landing): point platform links to production Render frontend | —                   | 01/12/2026          |
+| AIpaca-OS/landing-page | main   | b1d8c47   | fix(landing): align subscription plans with billing catalog      | —                   | 01/12/2026          |
+| AIpaca-OS/landing-page | main   | d64d8c7   | fix(landing): complete TB2 navigation and localization           | —                   | 01/12/2026          |
+| AIpaca-OS/landing-page | main   | 27c0e0e   | chore(security): remove unsafe editor configurations             | —                   | 01/12/2026          |
+
+## Repositorio Frontend Web Application
+
+
+| Repository                         | Branch         | Commit Id | Commit Message                                                                            | Commit Message Body | Committed on (Date) |
+| ---------------------------------- | -------------- | --------- | ----------------------------------------------------------------------------------------- | ------------------- | ------------------- |
+| AIpaca-OS/frontend-web-application | main / develop | 955d0cd   | fix(billing): separate current subscriptions from subscription history                    | —                   | 01/12/2026          |
+| AIpaca-OS/frontend-web-application | main / develop | df13075   | merge: integrate main with IAM and TB2 production frontend                                | —                   | 01/12/2026          |
+| AIpaca-OS/frontend-web-application | main / develop | c08d63a   | feat(iam): integrate JWT authentication and production backend with role-based dashboards | —                   | 01/12/2026          |
+
+## Repositorio Web Services
+
+| Repository             | Branch       | Commit Id | Commit Message                                                                        | Commit Message Body | Committed on (Date) |
+| ---------------------- | ------------ | --------- | ------------------------------------------------------------------------------------- | ------------------- | ------------------- |
+| AIpaca-OS/web-services | main/develop | ca5cb6b   | fix(openapi): document JWT bearer authentication for protected endpoints              | —                   | 01/12/2026          |
+| AIpaca-OS/web-services | main/develop | 55d1d0c   | fix(security): enforce ownership and authorized access across Rumbo contexts          | —                   | 01/12/2026          |
+| AIpaca-OS/web-services | main/develop | a02364c   | fix(billing): authorize subscription operations through IAM and driver ownership      | —                   | 01/12/2026          |
+| AIpaca-OS/web-services | main/develop | bbd2f20   | merge: reconcile main with validated develop and remove unsafe workspace automation   | —                   | 01/12/2026          |
+| AIpaca-OS/web-services | main/develop | 31033e2   | feat(notifications): integrate authorized route notices and trip journey events       | —                   | 01/12/2026          |
+| AIpaca-OS/web-services | main/develop | 859ca6d   | fix(ci): configure temporary JWT secret for integration tests                         | —                   | 01/12/2026          |
+| AIpaca-OS/web-services | main/develop | 933f2eb   | feat(iam): implement JWT authentication and role management following Learning Center | —                   | 01/12/2026          |
+| AIpaca-OS/web-services | main/develop | 742687b   | feat(routes): integrate domain events for route publication notifications             | —                   | 01/12/2026          |
+| AIpaca-OS/web-services | main/develop | 6f39d41   | fix(security): remove unauthorized VS Code execution configuration                    | —                   | 01/12/2026          |
+
 ## 5.3. Validation Interviews
 
 La validación de Rumbo se estructura alrededor de los segmentos definidos en el Needfinding: padres o tutores y conductores de movilidad escolar. Las sesiones contemplan la interacción directa con los User Flows de la aplicación web. Las tareas se presentan a través de situaciones de uso, sin guiar al entrevistado hacia una secuencia específica de botones.
