@@ -4940,44 +4940,69 @@ En esta sección se registra el objetivo establecido durante la reunión de Spri
   <tbody>
     <tr><th>Sprint #</th><td>Sprint 4</td></tr>
     <tr><th colspan="2">Sprint Planning Background</th></tr>
-    <tr><td colspan="2">Integración progresiva de la aplicación web con Web Services propios, incorporación de nuevas versiones de los productos públicos y validación del uso de Rumbo.</td></tr>
-    <tr><th>Date</th><td>4/11/2026</td></tr>
-    <tr><th>Time</th><td>15:00 - 17:00</td></tr>
+    <tr><td colspan="2">Finalización del desarrollo de la plataforma Rumbo mediante la culminación de las funcionalidades pendientes del frontend, backend y Landing Page, así como la implementación del Bounded Context de Identity and Access Management (IAM) y la integración de los modelos de persistencia.</td></tr>
+    <tr><th>Date</th><td>23/11/2026<td></tr>
+    <tr><th>Time</th><td>17:00 - 19:00</td></tr>
     <tr><th>Location</th><td>Virtual, Google Meet</td></tr>
     <tr><th>Prepared By</th><td>Lino Quispe, Leonardo Miguel</td></tr>
-    <tr><th>Attendees (to planning meeting)</th><td>Díaz Ramírez, Alejandro / Geronimo Puma, Kevin Joel / Lino Quispe, Leonardo Miguel / Meza Soza, Alexandra Yamile</td></tr>
-    <tr><th>Sprint 2 Review Summary</th><td>Durante el Sprint 2 se realizó la primera integración de los módulos CRUD del Frontend Angular con las Fake REST APIs, permitiendo gestionar los recursos de los distintos Bounded Contexts. Además, se desplegó la primera versión de la aplicación web de Rumbo.</td></tr>
-    <tr><th>Sprint 2 Retrospective Summary</th><td>Después del desarrollo del Sprint 2 se identificó la necesidad de mejorar la organización del equipo y la planificación del desarrollo del proyecto. Debido a que algunas actividades se realizaron con poco margen de tiempo, fue necesario optimizar los recursos disponibles, lo que llevó a reducir el alcance de ciertos aspectos, como la documentación, el diseño visual de la plataforma y algunas funcionalidades. Como medida de mejora, se propuso iniciar las actividades con mayor anticipación y distribuir la carga de trabajo de manera más eficiente, asegurando que todos los aspectos planificados reciban la atención necesaria.</td></tr>
+    <tr><th>Attendees (to planning meeting)</th><td>Lino Quispe, Leonardo Miguel / Meza Soza, Alexandra Yamile</td></tr>
+    <tr><th>Sprint 3 Review Summary</th><td>Durante el Sprint 3 se avanzó en la integración del Frontend Web Application con los Web Services propios de Rumbo. Asimismo, se desarrollaron y desplegaron funcionalidades del backend, permitiendo contar con una primera versión de los servicios conectados a la base de datos. También se continuó con la implementación de las funcionalidades correspondientes a los distintos Bounded Contexts de la plataforma.</td></tr>
+    <tr><th>Sprint 3 Retrospective Summary</th><td>[Incorporar los principales aspectos identificados durante la retrospectiva del Sprint 3].</td></tr>
     <tr><th colspan="2">Sprint Goal &amp; User Stories</th></tr>
-    <tr><th>Sprint 3 Goal</th><td>Our focus is on enabling school transport drivers to configure routes with ordered stops, schedules, and student assignments through the web application and RESTful services. We believe this will provide persistent route configuration and facilitate its verification through documented service contracts and acceptance scenarios. This will be confirmed when the committed User Stories satisfy their Acceptance Criteria and the expected functionality is demonstrated during Sprint Review 3 for milestone.</td></tr>
-    <tr><th>Sprint 3 Velocity</th><td>35 Story Points</td></tr>
-    <tr><th>Sum of Story Points</th><td>52 Story Points</td></tr>
+    <tr><th>Sprint 4 Goal</th><td>Our focus is on completing the development of the Rumbo platform by finalizing the pending functionalities of the Frontend Web Application, backend Web Services, and Landing Page. We also aim to implement the Identity and Access Management Bounded Context to enable account and user administration, completing the eight persistence models presented in Chapter IV. We believe this will provide a fully integrated platform with the core functionalities required to support its intended users. This will be confirmed when the committed User Stories satisfy their Acceptance Criteria and the expected functionality is demonstrated during Sprint Review 4.</td></tr>
+    <tr><th>Sprint 4 Velocity</th><td>[Story Points completados]</td></tr>
+    <tr><th>Sum of Story Points</th><td>[Story Points comprometidos]</td></tr>
   </tbody>
 </table>
 
 #### 5.2.3.2. Aspect Leaders and Collaborators
 
-La matriz LACX refleja la distribución de responsabilidades establecida para el Sprint 3. En esta iteración, los aspectos considerados corresponden principalmente a los Bounded Context definidos para la plataforma Rumbo, con excepción de **Vehicle & Credential**, cuya gestión quedó reducida a referencias esenciales de **Routes &amp; Trip Planning** debido a la salida de uno de los integrantes del equipo. Asimismo, se incorporan otros aspectos complementarios necesarios para el cumplimiento de los objetivos del Sprint. A continuación, se presentan los aspectos considerados y los responsables asignados a cada uno.
+La matriz LACX refleja la distribución de responsabilidades establecida para el Sprint 4. En esta iteración, los aspectos considerados corresponden principalmente a los Bounded Context de **Subscription and Billing** e **Identity and Access Management**. Asimismo, se incluyen actividades relacionadas con la actualización de la **Landing Page** y la elaboración de la **Sprint Documentation**, ya que también resultan necesarias para completar el desarrollo de la plataforma Rumbo. A continuación, se presentan los aspectos considerados y los responsables asignados a cada uno.
 
 <table>
 <thead>
 <tr>
 <th>Team Member (Last Name, First Name)</th>
 <th>GitHub Username</th>
-<th>Routes &amp; Trip Planning<br>Leader (L) / Collaborator (C)</th>
-<th>Students<br>Leader (L) / Collaborator (C)</th>
 <th>Billing<br>Leader (L) / Collaborator (C)</th>
-<th>Notifications<br>Leader (L) / Collaborator (C)</th>
+<th>Identity &amp; Access Management<br>Leader (L) / Collaborator (C)</th>
+<th>Sprint Documentation<br>Leader (L) / Collaborator (C)</th>
+<th>Landing Page<br>Leader (L) / Collaborator (C)</th>
 </tr>
 </thead>
 <tbody>
-<tr><td>Díaz Ramírez, Alejandro</td><td>aleedr</td><td>—</td><td>L</td><td>—</td><td>—</td></tr>
-<tr><td>Geronimo Puma, Kevin Joel</td><td>qebim18</td><td>—</td><td>—</td><td>L</td><td>—</td></tr>
-<tr><td>Lino Quispe, Leonardo Miguel</td><td>linolw</td><td>L</td><td>—</td><td>—</td><td>—</td></tr>
-<tr><td>Meza Soza, Alexandra Yamile</td><td>AlexandraYMS</td><td>—</td><td>—</td><td>—</td><td>L</td></tr>
+<tr>
+<td>Lino Quispe, Leonardo Miguel</td>
+<td>linolw</td>
+<td>L</td>
+<td>L</td>
+<td>C</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Meza Soza, Alexandra Yamile</td>
+<td>AlexandraYMS</td>
+<td>C</td>
+<td>C</td>
+<td>L</td>
+<td>L</td>
+</tr>
 </tbody>
 </table>
 
+#### 5.2.3.3. Sprint Backlog 4
+
+El Sprint Backlog 4 presenta las historias de usuario seleccionadas para el sprint y las tareas asociadas a cada una, detallando el trabajo necesario para alcanzar el Sprint Goal establecido durante el Sprint Planning.
+
+**Sprint Board público:** https://aipaca.atlassian.net/jira/software/projects/RMO/boards/2/backlog
+
+<div align="center">
+  <img src="./assets/chapter5/sprint-3.png" alt="Sprint 3 Backlog Board en Jira" width="95%">
+</div>
+
+![alt text](image-8.png)
+
+<br>
 
 ## 5.3. Validation Interviews
 
