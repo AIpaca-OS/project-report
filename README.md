@@ -5128,6 +5128,282 @@ Durante el Sprint 4 se registraron múltiples commits en los tres repositorios d
 | AIpaca-OS/web-services | main/develop | 742687b   | feat(routes): integrate domain events for route publication notifications             | —                   | 01/12/2026          |
 | AIpaca-OS/web-services | main/develop | 6f39d41   | fix(security): remove unauthorized VS Code execution configuration                    | —                   | 01/12/2026          |
 
+#### 5.2.3.5. Execution Evidence for Sprint Review
+
+En esta sección se mostrarán las capturas que evidencian todo lo desarrollado durante el Sprint 4, incluyendo las modificaciones realizadas en la Landing Page, la aplicación web frontend y el backend, junto con los enlaces de despliegue correspondientes a cada uno de estos componentes.
+
+En primer lugar, se presentan los botones actualizados de la Landing Page, que redirigen a los usuarios hacia el inicio de sesión de la plataforma Rumbo.
+
+**URL pública de la Landing Page:** https://aipaca-os.github.io/landing-page
+
+**URL pública del Repositorio de la Landing Page:** https://github.com/AIpaca-OS/landing-page
+
+![alt text](image-39.png)
+
+<br>
+
+En segundo lugar, se presentan las capturas de las interfaces finales del Frontend Web Application de Rumbo, que ahora incorpora funcionalidades de autenticación y acceso mediante cuentas de usuario.
+
+**URL pública del Frontend Web Application:** https://aipaca-os.github.io/frontend-web-application
+
+**URL pública del Repositorio del Frontend Web Application:** https://github.com/AIpaca-OS/frontend-web-application
+
+### Login 
+
+Para ingresar a la plataforma Rumbo, se puede utilizar una de las siguientes cuentas de demostración, según el tipo de usuario cuya interfaz se desee visualizar:
+
+| Tipo de usuario    | Usuario       | Contraseña      |
+| ------------------ | ------------- | --------------- |
+| Tutor              | `tutor.demo`  | `RumboTutor12`  |
+| Conductor (Driver) | `driver.demo` | `RumboDriver12` |
+
+![alt text](image-38.png)
+
+### Rumbo: Conductores
+
+![alt text](image-8.png)
+
+![alt text](image-9.png)
+
+![alt text](image-10.png)
+
+![alt text](image-11.png)
+
+![alt text](image-12.png)
+
+![alt text](image-13.png)
+
+![alt text](image-15.png)
+
+
+### Rumbo: Tutores
+
+![alt text](image-16.png)
+
+![alt text](image-17.png)
+
+![alt text](image-18.png)
+
+![alt text](image-19.png)
+
+![alt text](image-20.png)
+
+
+<br>
+
+Por último, se presenta Swagger, con los nuevos endpoints implementados relacionados con el Bounded Context de Identity and Access Management (IAM).
+
+**URL pública de los Web Services:** https://web-services-gjgh.onrender.com/swagger-ui/index.html#/
+
+**URL pública del Repositorio de los Web Services:** https://github.com/AIpaca-OS/web-services
+
+
+![alt text](image-21.png)
+
+![alt text](image-22.png)
+
+![alt text](image-23.png)
+
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 4 se amplió la documentación de los Web Services de Rumbo mediante la incorporación de los nuevos endpoints correspondientes al Bounded Context de Identity and Access Management (IAM). Estos endpoints permiten gestionar la autenticación mediante tokens, así como las operaciones relacionadas con los roles y usuarios de la plataforma. En esta sección se presentan las evidencias de los endpoints añadidos en Swagger, incluyendo sus métodos HTTP, sintaxis de llamada, parámetros, ejemplos de solicitudes y respuestas, y demás detalles necesarios para su utilización.
+
+### Tokens
+
+![alt text](image-42.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/tokens</code></td>
+      <td>POST</td>
+      <td>Generar un token de autenticación (Sign-in)</td>
+      <td><code>POST /api/v1/tokens</code></td>
+      <td>Body: username, password</td>
+      <td><code>{"username":"john.doe","password":"SecurePass123!"}</code></td>
+      <td><code>{"id":1,"username":"john.doe","token":"eyJhbGciOiJIUzI1NiIs..."}</code></td>
+      <td>Genera un token de autenticación para permitir que el usuario acceda a la plataforma.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Roles
+
+![alt text](image-41.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/roles</code></td>
+      <td>GET</td>
+      <td>Obtener todos los roles</td>
+      <td><code>GET /api/v1/roles</code></td>
+      <td>Ninguno</td>
+      <td>N/A (No requiere body)</td>
+      <td><code>{"id":1,"name":"ROLE_USER"}</code></td>
+      <td>Devuelve la lista de roles disponibles en el sistema.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Users
+
+![alt text](image-40.png)
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;">
+  <thead>
+    <tr>
+      <th style="width:15%;">Endpoint</th>
+      <th style="width:6%;">Método HTTP</th>
+      <th style="width:12%;">Acción implementada</th>
+      <th style="width:12%;">Sintaxis de llamada</th>
+      <th style="width:10%;">Parámetros</th>
+      <th style="width:13%;">Ejemplo Request</th>
+      <th style="width:18%;">Ejemplo Response</th>
+      <th style="width:14%;">Explicación Response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/v1/users</code></td>
+      <td>GET</td>
+      <td>Obtener todos los usuarios</td>
+      <td><code>GET /api/v1/users</code></td>
+      <td>Ninguno</td>
+      <td>N/A (No requiere body)</td>
+      <td><code>[{"id":1,"username":"john.doe","roles":["ROLE_USER"]}]</code></td>
+      <td>Devuelve la lista de usuarios registrados, incluyendo sus identificadores, nombres de usuario y roles asignados.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/users</code></td>
+      <td>POST</td>
+      <td>Registrar un usuario (Sign-up)</td>
+      <td><code>POST /api/v1/users</code></td>
+      <td>Body: username, password, roles</td>
+      <td><code>{"username":"john.doe","password":"SecurePass123!","roles":["ROLE_USER"]}</code></td>
+      <td><code>{"id":1,"username":"john.doe","roles":["ROLE_USER"]}</code></td>
+      <td>Registra un nuevo usuario y devuelve su información junto con los roles asignados.</td>
+    </tr>
+    <tr>
+      <td><code>/api/v1/users/{userId}</code></td>
+      <td>GET</td>
+      <td>Obtener un usuario por ID</td>
+      <td><code>GET /api/v1/users/1</code></td>
+      <td>Path: userId</td>
+      <td>N/A (No requiere body)</td>
+      <td><code>{"id":1,"username":"john.doe","roles":["ROLE_USER"]}</code></td>
+      <td>Devuelve la información de un usuario específico, incluyendo sus roles asignados.</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Durante el Sprint 4 se realizaron actualizaciones en los servicios de Rumbo que ya se encontraban desplegados en la plataforma Render y Github Pages. Estas modificaciones permitieron incorporar los últimos cambios desarrollados en los Web Services y mantener actualizada la versión de la aplicación disponible para su consumo desde el frontend.
+
+En primer lugar, se actualizaron los Web Services desplegados en Render, incorporando las modificaciones correspondientes al Bounded Context de Identity and Access Management (IAM), así como los ajustes realizados en los demás contextos del backend. De esta manera, se mantuvo disponible la API de Rumbo con las funcionalidades implementadas durante el sprint.
+
+![alt text](image-36.png)
+
+Posteriormente, se actualizó el Frontend Web Application, incorporando las funcionalidades de autenticación y autorización mediante cuentas de usuario. Esto permitió que la versión desplegada de la plataforma reflejara los últimos cambios realizados y estuviera disponible para su acceso según los roles de Tutor y Conductor.
+
+![alt text](image-37.png)
+### Servicios Desplegados
+
+A continuación, se presentan las evidencias de los servicios de Rumbo disponibles en Render y de la documentación Swagger correspondiente a los Web Services actualizados.
+
+![alt text](image-34.png)
+
+![alt text](image-35.png)
+
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+La colaboración durante el Sprint 4 se evidencia mediante las métricas de actividad registradas en los repositorios de GitHub correspondientes al Landing Page, Frontend Web Application y Web Services de Rumbo. Estas métricas permiten identificar las contribuciones realizadas por los integrantes del equipo y visualizar los cambios efectuados en los distintos componentes de la plataforma durante esta iteración.
+
+A continuación, se presenta un resumen de estas métricas junto con las capturas correspondientes.
+
+**Frontend Web Application**
+
+El repositorio Frontend Web Application contiene la implementación de la plataforma utilizando Angular. Las siguientes capturas muestran el resumen de actividad, los colaboradores y la red de ramas del repositorio.
+
+**Resumen de actividad (Pulse)**
+
+![alt text](image-26.png)
+
+**Colaboradores (Contributors)**
+
+![alt text](image-27.png)
+
+**Gráfico de red (Network Graph)**
+
+![alt text](image-28.png)
+
+Referencias del repositorio:
+
+- [Frontend Web Application - Commits (develop)](https://github.com/AIpaca-OS/frontend-web-application/commits/develop)
+- [Frontend Web Application - Pull Requests](https://github.com/AIpaca-OS/frontend-web-application/pulls)
+
+**Web Services**
+
+El repositorio Web Services contiene la implementación del backend utilizando Spring Boot. Las siguientes evidencias presentan la actividad de desarrollo, la distribución de contribuciones entre los integrantes y la estructura de ramas del repositorio.
+
+**Resumen de actividad (Pulse)**
+
+![alt text](image-29.png)
+
+**Colaboradores (Contributors)**
+
+![alt text](image-30.png)
+
+**Gráfico de red (Network Graph)**
+
+![alt text](image-31.png)
+
+Referencias del repositorio:
+
+- [Web Services - Commits (develop)](https://github.com/AIpaca-OS/web-services/commits/develop)
+- [Web Services - Pull Requests](https://github.com/AIpaca-OS/web-services/pulls)
+
+**Landing Page**
+
+El repositorio Landing Page complementa la aplicación principal mediante la presentación del producto a sus usuarios objetivo. A continuación, se incluye la evidencia disponible sobre las contribuciones realizadas durante el Sprint 4.
+
+**Colaboradores (Contributors)**
+
+![alt text](image-32.png)
+
+Referencias del repositorio:
+
+- [Landing Page - Commits (main)](https://github.com/AIpaca-OS/landing-page/commits/main)
+- [Landing Page - Pull Requests](https://github.com/AIpaca-OS/landing-page/pulls)
+
+
 ## 5.3. Validation Interviews
 
 La validación de Rumbo se estructura alrededor de los segmentos definidos en el Needfinding: padres o tutores y conductores de movilidad escolar. Las sesiones contemplan la interacción directa con los User Flows de la aplicación web. Las tareas se presentan a través de situaciones de uso, sin guiar al entrevistado hacia una secuencia específica de botones.
