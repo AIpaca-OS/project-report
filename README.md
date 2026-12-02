@@ -4934,7 +4934,7 @@ En el Sprint 4 de Rumbo se busca concluir por completo el proceso de desarrollo 
 
 #### 5.2.4.1. Sprint Planning 4
 
-En esta sección se registra el objetivo establecido durante la reunión de Sprint Planning correspondiente al Sprint 3. Durante dicha reunión, se definió como objetivo completar el desarrollo de la Frontend Web Application de Rumbo, priorizando los módulos de planificación de rutas, gestión de estudiantes, subscripciones y notificaciones, así como avanzar en la implementación de una parte del backend. Asimismo, se acordó incorporar dos nuevas secciones en la Landing Page, destinadas a presentar los videos About-the-Product y About-the-Team. De esta manera, se busca que los potenciales usuarios puedan conocer mejor la plataforma, sus funcionalidades y al equipo responsable de su desarrollo.
+En esta sección se registra el objetivo establecido durante la reunión de Sprint Planning correspondiente al Sprint 4. Durante dicha reunión, se definió como objetivo concluir el desarrollo de la plataforma Rumbo, priorizando la finalización de las historias de usuario pendientes tanto del backend como del Frontend Web Application. Asimismo, se estableció completar la implementación del Bounded Context de Identity and Access Management (IAM), destinado a la administración de cuentas, autenticación y autorización de los usuarios. Adicionalmente, se contempló finalizar las actividades pendientes de la Landing Page y completar los modelos de persistencia presentados en el Capítulo IV. 
 
 <table>
   <tbody>
@@ -4947,11 +4947,11 @@ En esta sección se registra el objetivo establecido durante la reunión de Spri
     <tr><th>Prepared By</th><td>Lino Quispe, Leonardo Miguel</td></tr>
     <tr><th>Attendees (to planning meeting)</th><td>Lino Quispe, Leonardo Miguel / Meza Soza, Alexandra Yamile</td></tr>
     <tr><th>Sprint 3 Review Summary</th><td>Durante el Sprint 3 se avanzó en la integración del Frontend Web Application con los Web Services propios de Rumbo. Asimismo, se desarrollaron y desplegaron funcionalidades del backend, permitiendo contar con una primera versión de los servicios conectados a la base de datos. También se continuó con la implementación de las funcionalidades correspondientes a los distintos Bounded Contexts de la plataforma.</td></tr>
-    <tr><th>Sprint 3 Retrospective Summary</th><td>[Incorporar los principales aspectos identificados durante la retrospectiva del Sprint 3].</td></tr>
+    <tr><th>Sprint 3 Retrospective Summary</th><td>A pesar de algunas dificultades durante el desarrollo y de ciertas deficiencias en la coordinación entre los integrantes del equipo, el Sprint 3 tuvo resultados bastante satisfactorios. Se logró completar exitosamente el desarrollo del Frontend Web Application para los dos usuarios objetivo de la plataforma, además de avanzar significativamente en la implementación del backend. Asimismo, se consiguió completar y refinar la documentación del proyecto, mejorando la calidad y claridad de los entregables, aspecto que también fue reconocido por el tutor durante su revisión. En general, los resultados obtenidos permitieron cumplir satisfactoriamente con una parte importante de los objetivos establecidos para esta iteración.</td></tr>
     <tr><th colspan="2">Sprint Goal &amp; User Stories</th></tr>
     <tr><th>Sprint 4 Goal</th><td>Our focus is on completing the development of the Rumbo platform by finalizing the pending functionalities of the Frontend Web Application, backend Web Services, and Landing Page. We also aim to implement the Identity and Access Management Bounded Context to enable account and user administration, completing the eight persistence models presented in Chapter IV. We believe this will provide a fully integrated platform with the core functionalities required to support its intended users. This will be confirmed when the committed User Stories satisfy their Acceptance Criteria and the expected functionality is demonstrated during Sprint Review 4.</td></tr>
-    <tr><th>Sprint 4 Velocity</th><td>[Story Points completados]</td></tr>
-    <tr><th>Sum of Story Points</th><td>[Story Points comprometidos]</td></tr>
+    <tr><th>Sprint 4 Velocity</th><td>75 Story Points</td></tr>
+    <tr><th>Sum of Story Points</th><td>99 Story Points</td></tr>
   </tbody>
 </table>
 
