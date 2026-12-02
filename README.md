@@ -4990,19 +4990,107 @@ La matriz LACX refleja la distribución de responsabilidades establecida para el
 </tbody>
 </table>
 
-#### 5.2.3.3. Sprint Backlog 4
+#### 5.2.4.3. Sprint Backlog 4
 
 El Sprint Backlog 4 presenta las historias de usuario seleccionadas para el sprint y las tareas asociadas a cada una, detallando el trabajo necesario para alcanzar el Sprint Goal establecido durante el Sprint Planning.
 
 **Sprint Board público:** https://aipaca.atlassian.net/jira/software/projects/RMO/boards/2/backlog
 
 <div align="center">
-  <img src="./assets/chapter5/sprint-3.png" alt="Sprint 3 Backlog Board en Jira" width="95%">
+  <img src="./assets/chapter5/sprint-4.png" alt="Sprint 3 Backlog Board en Jira" width="95%">
 </div>
 
-![alt text](image-8.png)
-
 <br>
+
+<table>
+<thead>
+<tr><th>Sprint #</th><th colspan="8">Sprint 4</th></tr>
+<tr><th colspan="3">User Story</th><th colspan="6">Work-Item / Task</th></tr>
+<tr>
+<th>Story Id</th><th>Story Title</th><th>Story Points</th>
+<th>Task Id</th><th>Task Title</th><th>Task Description</th><th>Estimation (Hours)</th><th>Assigned To</th><th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr><td rowspan="2">RMO-13</td><td rowspan="2">Registrar vehículo y credenciales del servicio</td><td rowspan="2">5</td><td>T01</td><td>Implement Vehicle Registration</td><td>Implementar la funcionalidad para registrar vehículos y almacenar su información.</td><td>3</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+<tr><td>T02</td><td>Implement Service Credential Management</td><td>Desarrollar la gestión y validación de las credenciales asociadas al servicio.</td><td>2</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-15</td><td rowspan="2">Crear una ruta con sus paradas</td><td rowspan="2">8</td><td>T03</td><td>Implement Route Creation</td><td>Desarrollar la funcionalidad para crear rutas y registrar sus datos principales.</td><td>4</td><td>Leonardo Lino</td><td>In-Process</td></tr>
+<tr><td>T04</td><td>Implement Stop Management</td><td>Implementar la gestión y organización de las paradas asociadas a cada ruta.</td><td>4</td><td>Leonardo Lino</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-51</td><td rowspan="2">Habilitar el acceso de un asistente</td><td rowspan="2">5</td><td>T05</td><td>Implement Assistant Account Registration</td><td>Desarrollar la funcionalidad para registrar cuentas de asistentes.</td><td>3</td><td>Alexandra Meza</td><td>To-do</td></tr>
+<tr><td>T06</td><td>Implement Assistant Access Authorization</td><td>Configurar los permisos y validar el acceso de los asistentes a la plataforma.</td><td>2</td><td>Alexandra Meza</td><td>To-do</td></tr>
+
+<tr><td rowspan="2">RMO-9</td><td rowspan="2">Identificar los beneficios de mi segmento e ingresar a Rumbo</td><td rowspan="2">2</td><td>T07</td><td>Implement Audience Benefits Section</td><td>Implementar la sección de la Landing Page que presenta los beneficios de Rumbo según cada segmento.</td><td>1</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+<tr><td>T08</td><td>Configure Segment Access Navigation</td><td>Configurar los enlaces de navegación para facilitar el acceso de los usuarios a la plataforma.</td><td>1</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-11</td><td rowspan="2">Consultar los documentos legales del servicio</td><td rowspan="2">1</td><td>T09</td><td>Implement Legal Documents Section</td><td>Implementar la sección destinada a presentar los documentos legales del servicio.</td><td>1</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+<tr><td>T10</td><td>Configure Legal Document Navigation</td><td>Configurar los enlaces para consultar los documentos legales correspondientes.</td><td>1</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-19</td><td rowspan="2">Consultar la información declarada del conductor</td><td rowspan="2">5</td><td>T11</td><td>Implement Driver Information Retrieval</td><td>Desarrollar la funcionalidad para recuperar la información declarada del conductor.</td><td>3</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+<tr><td>T12</td><td>Implement Driver Information Display</td><td>Implementar la visualización de los datos del conductor en la interfaz correspondiente.</td><td>2</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-16</td><td rowspan="2">Registrar una incidencia</td><td rowspan="2">5</td><td>T13</td><td>Implement Incident Registration</td><td>Desarrollar la funcionalidad para registrar incidencias relacionadas con el servicio de transporte.</td><td>3</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+<tr><td>T14</td><td>Implement Incident Data Validation</td><td>Implementar validaciones para garantizar la consistencia de la información registrada.</td><td>2</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-17</td><td rowspan="2">Configurar las preferencias de notificación</td><td rowspan="2">3</td><td>T15</td><td>Implement Notification Preferences Management</td><td>Desarrollar la funcionalidad para configurar las preferencias de notificación de los usuarios.</td><td>2</td><td>Alexandra Meza</td><td>To-do</td></tr>
+<tr><td>T16</td><td>Implement Preference Validation</td><td>Implementar validaciones para aplicar correctamente las preferencias configuradas.</td><td>2</td><td>Alexandra Meza</td><td>To-do</td></tr>
+
+<tr><td rowspan="2">RMO-31</td><td rowspan="2">Confirmar el conocimiento de una incidencia</td><td rowspan="2">2</td><td>T17</td><td>Implement Incident Acknowledgment</td><td>Desarrollar la funcionalidad para confirmar que el usuario ha tomado conocimiento de una incidencia.</td><td>1</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+<tr><td>T18</td><td>Implement Acknowledgment Status Update</td><td>Actualizar el estado de la incidencia después de recibir la confirmación del usuario.</td><td>1</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-25</td><td rowspan="2">Integración con servicio de mapas para direcciones de paradas</td><td rowspan="2">5</td><td>T19</td><td>Integrate Maps Service</td><td>Integrar el servicio de mapas para obtener información geográfica de las direcciones.</td><td>3</td><td>Leonardo Lino</td><td>To-do</td></tr>
+<tr><td>T20</td><td>Implement Stop Address Geolocation</td><td>Implementar la búsqueda y validación de ubicaciones correspondientes a las paradas de una ruta.</td><td>2</td><td>Leonardo Lino</td><td>To-do</td></tr>
+
+<tr><td rowspan="2">RMO-41</td><td rowspan="2">Confirmar la llegada al colegio e iniciar el retorno</td><td rowspan="2">3</td><td>T21</td><td>Implement School Arrival Confirmation</td><td>Desarrollar la funcionalidad para registrar la llegada del vehículo al colegio.</td><td>2</td><td>Leonardo Lino</td><td>In-Process</td></tr>
+<tr><td>T22</td><td>Implement Return Trip Initialization</td><td>Implementar la actualización del estado del viaje para iniciar el recorrido de retorno.</td><td>2</td><td>Leonardo Lino</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-42</td><td rowspan="2">Confirmar la entrega del estudiante</td><td rowspan="2">5</td><td>T23</td><td>Implement Student Delivery Confirmation</td><td>Desarrollar la funcionalidad para registrar la entrega del estudiante al finalizar su traslado.</td><td>3</td><td>Leonardo Lino</td><td>In-Process</td></tr>
+<tr><td>T24</td><td>Implement Student Delivery Status Update</td><td>Actualizar el estado del estudiante y del viaje después de confirmar su entrega.</td><td>2</td><td>Leonardo Lino</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-44</td><td rowspan="2">Consultar el estado actual del traslado</td><td rowspan="2">5</td><td>T25</td><td>Implement Current Trip Status Retrieval</td><td>Desarrollar la funcionalidad para consultar el estado actual del traslado de un estudiante.</td><td>3</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+<tr><td>T26</td><td>Implement Trip Status Display</td><td>Implementar la visualización de los estados del traslado en la interfaz del usuario.</td><td>2</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-45</td><td rowspan="2">Consultar la línea de tiempo del trayecto</td><td rowspan="2">5</td><td>T27</td><td>Implement Trip Timeline Retrieval</td><td>Desarrollar la funcionalidad para recuperar los eventos e hitos registrados durante el trayecto.</td><td>3</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+<tr><td>T28</td><td>Implement Trip Timeline Visualization</td><td>Implementar la visualización cronológica de los eventos del traslado.</td><td>2</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-47</td><td rowspan="2">Registrar cuenta de conductor</td><td rowspan="2">3</td><td>T29</td><td>Implement Driver Account Registration</td><td>Desarrollar la funcionalidad para crear cuentas de conductores.</td><td>2</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+<tr><td>T30</td><td>Implement Driver Profile Association</td><td>Asociar la cuenta registrada con el perfil correspondiente del conductor.</td><td>2</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-48</td><td rowspan="2">Registrar cuenta de padre o tutor</td><td rowspan="2">3</td><td>T31</td><td>Implement Parent or Guardian Registration</td><td>Desarrollar la funcionalidad para registrar cuentas de padres o tutores.</td><td>2</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+<tr><td>T32</td><td>Implement Guardian Profile Association</td><td>Asociar las cuentas registradas con los perfiles de padres o tutores correspondientes.</td><td>2</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-49</td><td rowspan="2">Iniciar sesión según rol</td><td rowspan="2">3</td><td>T33</td><td>Implement User Authentication</td><td>Desarrollar la funcionalidad de autenticación para permitir el inicio de sesión de los usuarios.</td><td>2</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+<tr><td>T34</td><td>Implement Role-Based Access Redirection</td><td>Implementar la identificación del rol y la redirección del usuario a la interfaz correspondiente.</td><td>2</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-50</td><td rowspan="2">Recuperar acceso a la cuenta</td><td rowspan="2">3</td><td>T35</td><td>Implement Account Recovery Request</td><td>Desarrollar la funcionalidad para solicitar la recuperación del acceso a una cuenta.</td><td>2</td><td>Alexandra Meza</td><td>To-do</td></tr>
+<tr><td>T36</td><td>Implement Account Recovery Validation</td><td>Implementar las validaciones necesarias para restablecer el acceso de forma segura.</td><td>2</td><td>Alexandra Meza</td><td>To-do</td></tr>
+
+<tr><td rowspan="2">RMO-52</td><td rowspan="2">Endpoints del RESTful API para viajes e hitos</td><td rowspan="2">8</td><td>T37</td><td>Implement Trip Management Endpoints</td><td>Desarrollar endpoints RESTful para crear, consultar y actualizar los viajes.</td><td>4</td><td>Leonardo Lino</td><td>In-Process</td></tr>
+<tr><td>T38</td><td>Implement Milestone Management Endpoints</td><td>Desarrollar endpoints RESTful para registrar y consultar los hitos de los viajes.</td><td>4</td><td>Leonardo Lino</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-53</td><td rowspan="2">Autenticación y autorización con JWT y RBAC</td><td rowspan="2">5</td><td>T39</td><td>Implement JWT Authentication</td><td>Implementar la generación y validación de tokens JWT para autenticar a los usuarios.</td><td>3</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+<tr><td>T40</td><td>Implement Role-Based Access Control</td><td>Implementar mecanismos de autorización basados en roles y permisos de usuario.</td><td>2</td><td>Alexandra Meza</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-54</td><td rowspan="2">Integración con el servicio de notificaciones</td><td rowspan="2">5</td><td>T41</td><td>Integrate Notification Service</td><td>Integrar los servicios de notificaciones con los componentes correspondientes de la plataforma.</td><td>3</td><td>Alexandra Meza</td><td>To-do</td></tr>
+<tr><td>T42</td><td>Implement Notification Event Handling</td><td>Implementar el procesamiento de eventos que desencadenan el envío de notificaciones.</td><td>2</td><td>Alexandra Meza</td><td>To-do</td></tr>
+
+<tr><td rowspan="2">RMO-55</td><td rowspan="2">Integración con el servicio de verificación de credenciales</td><td rowspan="2">5</td><td>T43</td><td>Integrate Credential Verification Service</td><td>Integrar el servicio encargado de verificar las credenciales registradas en la plataforma.</td><td>3</td><td>Alexandra Meza</td><td>To-do</td></tr>
+<tr><td>T44</td><td>Implement Credential Verification Validation</td><td>Implementar validaciones para comprobar los resultados de la verificación de credenciales.</td><td>2</td><td>Alexandra Meza</td><td>To-do</td></tr>
+
+<tr><td rowspan="2">RMO-57</td><td rowspan="2">Persistencia consistente del estado y eventos del viaje</td><td rowspan="2">5</td><td>T45</td><td>Implement Trip State Persistence</td><td>Desarrollar la persistencia de los cambios de estado de los viajes.</td><td>3</td><td>Leonardo Lino</td><td>In-Process</td></tr>
+<tr><td>T46</td><td>Implement Trip Event Persistence</td><td>Implementar el almacenamiento consistente de los eventos e hitos asociados a los viajes.</td><td>2</td><td>Leonardo Lino</td><td>In-Process</td></tr>
+
+<tr><td rowspan="2">RMO-79</td><td rowspan="2">Integrar suscripciones del conductor con IAM y validar Billing</td><td rowspan="2">—</td><td>T47</td><td>Integrate Driver Subscription with IAM</td><td>Integrar la información de las suscripciones de los conductores con el contexto de identidad y acceso.</td><td>3</td><td>Leonardo Lino</td><td>To-do</td></tr>
+<tr><td>T48</td><td>Implement Billing Validation</td><td>Implementar validaciones para comprobar el estado de las suscripciones y su relación con Billing.</td><td>3</td><td>Leonardo Lino</td><td>To-do</td></tr>
+
+<tr><td rowspan="2">RMO-80</td><td rowspan="2">Completar navegación y documentos legales de la Landing Page</td><td rowspan="2">—</td><td>T49</td><td>Complete Landing Page Navigation</td><td>Completar y validar los elementos de navegación de la Landing Page.</td><td>2</td><td>Alexandra Meza</td><td>To-do</td></tr>
+<tr><td>T50</td><td>Integrate Legal Documents</td><td>Incorporar los documentos legales y verificar que sus enlaces funcionen correctamente.</td><td>2</td><td>Alexandra Meza</td><td>To-do</td></tr>
+
+<tr><td rowspan="2">RMO-81</td><td rowspan="2">Asegurar y desplegar la versión final de la Landing Page para TB2</td><td rowspan="2">—</td><td>T51</td><td>Validate Final Landing Page</td><td>Realizar pruebas de navegación, contenido y funcionamiento de la versión final de la Landing Page.</td><td>3</td><td>Alexandra Meza</td><td>To-do</td></tr>
+<tr><td>T52</td><td>Deploy Final Landing Page</td><td>Preparar y desplegar la versión final de la Landing Page para la entrega TB2.</td><td>2</td><td>Alexandra Meza</td><td>To-do</td></tr>
+</tbody>
+</table>
 
 ## 5.3. Validation Interviews
 
